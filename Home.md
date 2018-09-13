@@ -27,5 +27,5 @@ Features:
 
 6. Lab hour
 
-3:30 Lab
+* 3:30 Lab
 
