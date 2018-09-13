@@ -13,6 +13,7 @@ Features:
 * Voice feedback 
 
 2. Tools
+* Google Maps SDK for Android
 
 3. Database
 
