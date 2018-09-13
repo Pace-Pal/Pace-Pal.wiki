@@ -5,8 +5,10 @@ Welcome to the Pace-Pal wiki!
 Pace Pal in an app that communicates the real-time distance traveled between two people who happen to be walking or running.
 
 Features:
-     * Keep Track of distance of a person (two people, more?)
-     * Cardio stats  
+
+* Keep Track of distance of a person (two people, more?)
+
+* Cardio stats  
 
 2. Tools
 
