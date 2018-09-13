@@ -8,7 +8,9 @@ Features:
 
 * Keep Track of distance of a person (two people, more?)
 
-* Cardio stats  
+* Cardio stats 
+
+* Voice feedback 
 
 2. Tools
 
