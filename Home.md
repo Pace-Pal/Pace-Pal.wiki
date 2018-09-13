@@ -15,13 +15,13 @@ Features:
 3. Database
 
 4. Team Members
-
-5. Team Numbers
-
 * Aaron Marroquin
 * Feliciano Murillo
 * Marissa Palos
 * Mason Juarez
+5. Team Numbers
+
+
 
 6. Lab hour
 
