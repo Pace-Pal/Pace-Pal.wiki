@@ -1,7 +1,5 @@
 Welcome to the Pace-Pal wiki!
 
-3:30 Lab
-
 1. Explanation of our idea
 
 2. Tools
@@ -13,4 +11,5 @@ Welcome to the Pace-Pal wiki!
 5. Team Numbers
 
 6. Lab hour
+3:30 Lab
 
