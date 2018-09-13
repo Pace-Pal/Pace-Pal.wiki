@@ -11,5 +11,6 @@ Welcome to the Pace-Pal wiki!
 5. Team Numbers
 
 6. Lab hour
+
 3:30 Lab
 
