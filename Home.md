@@ -6,7 +6,7 @@ Pace Pal in an app that communicates the real-time distance traveled between two
 
 Features:
 
-* Keep Track of distance of a person (two people, more?)
+* Keep Track of the distance traveled of a person running and do a live comparison with that person's distance against that of another person (two people, more?)
 
 * Cardio stats 
 
