@@ -8,11 +8,11 @@ In a world of fitness, PacePal allows friends to do Collaborative Cardio. How do
 
 Users will have the freedom to choose from 3 modes: **Competitive, Collaborative, and Social.**
 
-**In the Competitive mode,** friends decide on a Goal Distance; for example, two friends want to see who runs 3 miles first. PacePal will silmutaneously track each friend, although they may be competing in two completely different neighborhoods. 
+* **In the Competitive mode,** friends decide on a Goal Distance; for example, two friends want to see who runs 3 miles first. PacePal will silmutaneously track each friend, although they may be competing in two completely different neighborhoods. 
 
-**In the Collaborative mode,** two friends work towards a common goal; for example, two friends want to walk a **combined** distance of 4 miles. PacePal gives those friends the flexibility to walk in their own respective locations, while still working on the same goal.
+* **In the Collaborative mode,** two friends work towards a common goal; for example, two friends want to walk a **combined** distance of 4 miles. PacePal gives those friends the flexibility to walk in their own respective locations, while still working on the same goal.
 
-**In Social mode,** users are able to have a stress-free experience, void of any goals or competition. PacePal will facilitate a friendly cardio session, tracking their stats, but not encouraging competition. 
+* **In Social mode,** users are able to have a stress-free experience, void of any goals or competition. PacePal will facilitate a friendly cardio session, tracking their stats, but not encouraging competition. 
 
 
 
