@@ -14,6 +14,7 @@ Features:
 
 2. Tools
 * Google Maps SDK for Android
+* Android studio for app development 
 
 3. Database
 
