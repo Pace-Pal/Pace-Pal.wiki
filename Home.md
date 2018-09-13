@@ -18,10 +18,10 @@ Features:
 
 5. Team Numbers
 
-Aaron Marroquin
-Feliciano Murillo
-Marissa Palos
-Mason Juarez
+* Aaron Marroquin
+* Feliciano Murillo
+* Marissa Palos
+* Mason Juarez
 
 6. Lab hour
 
