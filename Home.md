@@ -25,7 +25,7 @@ Features:
 
 &#10084; Cardio stats 
 
->&#xf130; Voice feedback 
+<i style="font-size:24px" class="fa">&#xf130;</i> Voice feedback 
 
 2. Tools
 
