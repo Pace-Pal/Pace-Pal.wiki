@@ -22,7 +22,7 @@ Users will have the freedom to choose from 3 modes: **Competitive, Collaborative
 * **In Social mode,** users are able to have a stress-free experience, void of any goals or competition. PacePal will facilitate a friendly cardio session, tracking their stats, but not encouraging competition. 
 
 **1.3 Overview**
-This wiki provides an in-depth description of every aspect of our project. All sections will be focused on breaking down the concepts, components, and their purpose within the design of Pace-Pal so as to provide the reader an understanding of the big picture of the project.
+This wiki provides an in-depth description of every aspect of our project. All sections will be focused on breaking down concepts, components, and their purpose within the design of Pace-Pal so as to provide the reader an understanding of the big picture of the project.
 
 Features:
 
