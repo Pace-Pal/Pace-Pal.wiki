@@ -1,6 +1,10 @@
 Welcome to the Pace-Pal wiki!
 
-1. Explanation of our idea
+1**.Introduction**
+***
+
+
+1.1 Explanation of our idea
   
 Pace Pal in an app that communicates the real-time distance traveled between two people who happen to be walking or running.
 
