@@ -1,6 +1,6 @@
 Welcome to the Pace-Pal wiki!
 
-1**.Introduction**
+1.********Introduction********
 ***
 
 
