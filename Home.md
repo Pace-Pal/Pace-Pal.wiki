@@ -5,7 +5,7 @@ Welcome to the Pace-Pal wiki!
 
 1.1 Purpose
 
-Pace Pal is a phone application that turns running apps on their heads by allowing you to run with your friends in real time anytime, anywhere! 
+Pace Pal is a phone application that leaves other fitness apps in the dust by allowing you to run with your friends in real time anytime, anywhere! 
 
 1.1 Explanation of our idea
   
