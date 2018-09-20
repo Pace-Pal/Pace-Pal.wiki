@@ -2,4 +2,4 @@
 
 Mason Juarez - Aaron Marroquin - Feliciano Murillo - Marissa Palos
 
-_Fresno State_
+_California State University, Fresno_
