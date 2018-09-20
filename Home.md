@@ -47,5 +47,7 @@ Features:
 
 ## 6. Lab hour
 
+# Diagrams
+
 3:30 Lab
 
