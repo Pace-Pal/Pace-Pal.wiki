@@ -1,9 +1,9 @@
 Welcome to the Pace-Pal wiki!
 
-1.********Introduction********
+# 1.********Introduction********
 ***
 
-**1.1 Application Overview**
+## **1.1 Application Overview**
   
 Pace Pal in an app that communicates the real-time distance traveled between two people who happen to be walking or running.
 
@@ -17,7 +17,7 @@ Users will have the freedom to choose from 3 modes: **Competitive, Collaborative
 
 * **In Social mode,** users are able to have a stress-free experience, void of any goals or competition. PacePal will facilitate a friendly cardio session, tracking their stats, but not encouraging competition. 
 
-**1.2 Scope**
+## **1.2 Scope**
 
 In a growing world of fitness an app to revolutionize fitness is essential. That is where PacePal comes in. PacePal is an app that will encourage friends to come together and work out. PacePal will encourage people to go out and work out together by allowing friends to run or walk in real time. PacePal will provide several functionalities that will allow individuals to track their daily, weekly and monthly stats.
 Every user will have an account where they can track their statistics and connect with their friends.
@@ -32,11 +32,11 @@ Features:
 
 <i style="font-size:24px" class="fa">&#xf130;</i> Voice feedback 
 
-2. Tools
+## 2. Tools
 
-3. Database
+## 3. Database
 
-4. Team Members
+## 4. Team Members
 * Aaron Marroquin
 * Feliciano Murillo
 * Marissa Palos
@@ -45,7 +45,7 @@ Features:
 
 
 
-6. Lab hour
+## 6. Lab hour
 
 3:30 Lab
 
