@@ -32,7 +32,9 @@ Features:
 
 <i style="font-size:24px" class="fa">&#xf130;</i> Voice feedback 
 
-## 2. Tools
+# 2. Description
+
+
 
 ## 3. Database
 
@@ -41,6 +43,7 @@ Features:
 * Feliciano Murillo
 * Marissa Palos
 * Mason Juarez
+
 5. Team Numbers
 
 
