@@ -26,11 +26,11 @@ Every user will have an account where they can track their statistics and connec
 
 Features:
 
-* Keep Track of distance of a person (two people, more?)
+&#127939; Keep Track of distance of a person (two people, more?)
 
 &#10084; Cardio stats 
 
-<i style="font-size:24px" class="fa">&#xf130;</i> Voice feedback 
+&#127908; Voice Feedback
 
 # 2. Description
 
