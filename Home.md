@@ -1,6 +1,7 @@
 Welcome to the Pace-Pal wiki!
 
 [1. Introduction](https://github.com/AzureDoritos/Pace-Pal/wiki#1introduction)
+[2. Desciption](https://github.com/AzureDoritos/Pace-Pal/wiki#2-description)
 
 # 1.********Introduction********
 ***
