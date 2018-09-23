@@ -2,6 +2,7 @@ Welcome to the Pace-Pal wiki!
 
 [1. Introduction](https://github.com/AzureDoritos/Pace-Pal/wiki#1introduction)
 [2. Desciption](https://github.com/AzureDoritos/Pace-Pal/wiki#2-description)
+[3. Database](https://github.com/AzureDoritos/Pace-Pal/wiki#3-database)
 
 # 1.********Introduction********
 ***
@@ -43,11 +44,11 @@ The client for Pace-Pal will be a mobile application created using c++ with Andr
 ## 2.4 The User
 The user for Pace-Pal only interacts with the mobile application GUI. From this GUI they must be able to perform all of the applications functionalities with ease.
 
-## 3. Database
+# 3. Database
 
 ## **3.1 Database Overview**
 
-The database stores user accounts and statistics. The user accounts and statistics will be stored via Firebase, a mobile and web application development platform. Firbase has a real time database service called Firestore which allows the app data to be synchronized with the users. Firestore has the ability to easily store, sync and query data for mobile and web apps. 
+The database stores user accounts and statistics. User accounts and statistics will be stored via Firebase, a mobile and web application development platform. Firebase has a real time database service called Firestore which allows the app data to be synchronized with the users. With Firestore  data can easily stored, synced and queried on mobile and web apps. 
 
 ## **3.2 Structured Database**
 Since Pace-Pal will give the user the ability to check statistics for daily, weekly, and monthly achievements it is necessary to have a well structured database. With Firestore it is possible to structure data in many ways. A hierarchy can be created to store related data that can be easily retrieved using expressive queries.
