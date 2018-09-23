@@ -56,7 +56,10 @@ Since Pace-Pal will give the user the ability to check statistics for daily, wee
 # 4. Requirements 
 
 ## 4.1 UI Requirements
-Login Page, Main Menu, Stats Page, Map Displahy W/ Live Distance Tracking Feed,etc
+Login Page, Main Menu, Stats Page, Map Display W/ Live Distance Tracking Feed,etc
+
+## 4.2 Functional Requirements 
+Profile System, Messaging System, Distance Tracking, Competitive Mode, Collaborative Mode, Social Mode, Stat Tracking System
 
 # 5. Plan
 
