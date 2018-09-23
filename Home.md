@@ -50,7 +50,7 @@ The user for Pace-Pal only interacts with the mobile application GUI. From this 
 The database stores user accounts and statistics. The user accounts and statistics will be stored via Firebase, a mobile and web application development platform. Firbase has a real time database service called Firestore which allows the app data to be synchronized with the users. Firestore has the ability to easily store, sync and query data for mobile and web apps. 
 
 ## **3.2 Structured Database**
-Since Pace-Pal will have the ability to check statistics of daily, weekly, and monthly achievements it is necessary to have a well structured database. With Firestore it is possible to structure data in many ways. A hierarchy can be created to store related data that can be easily retrieved using expressive queries.
+Since Pace-Pal will give the user the ability to check statistics for daily, weekly, and monthly achievements it is necessary to have a well structured database. With Firestore it is possible to structure data in many ways. A hierarchy can be created to store related data that can be easily retrieved using expressive queries.
 
  
 
