@@ -67,9 +67,9 @@ Things our app needs in order to ensure good user quality of life. Examples woul
 # 5. Plan
 Outlines the timeline we want for getting this thing done on time. 
 
-|Back-End| Front-End|
-|--------|----------|
-|        |          |
+| Week   | Front-End Goal| Back-End Goal |
+|--------|---------------|---------------|     
+| 1-2    |     Imp Stuff          |    Imp Stuff           |
 
 ## 6. Team Members
 * Aaron Marroquin
