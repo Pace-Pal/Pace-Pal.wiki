@@ -1,8 +1,10 @@
 Welcome to the Pace-Pal wiki!
 
 [1. Introduction](https://github.com/AzureDoritos/Pace-Pal/wiki#1introduction)
-[2. Desciption](https://github.com/AzureDoritos/Pace-Pal/wiki#2-description)
+[2. Software Description](https://github.com/AzureDoritos/Pace-Pal/wiki#2-description)
 [3. Database](https://github.com/AzureDoritos/Pace-Pal/wiki#3-database)
+[4. Requirements] (https://github.com/AzureDoritos/Pace-Pal/wiki#4-requirements)
+[5. Plan] (https://github.com/AzureDoritos/Pace-Pal/wiki#4-requirements)
 
 # 1.********Introduction********
 ***
