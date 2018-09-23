@@ -65,6 +65,11 @@ Profile System, Messaging System, Distance Tracking, Competitive Mode, Collabora
 Things our app needs in order to ensure good user quality of life. Examples would be quick creation of sessions, responsive menus, support for multiple phone resolutions, etc.
 
 # 5. Plan
+Outlines the timeline we want for getting this thing done on time. 
+
+|Back-End| Front-End|
+|--------|----------|
+|        |          |
 
 ## 6. Team Members
 * Aaron Marroquin
