@@ -61,6 +61,9 @@ Login Page, Main Menu, Stats Page, Map Display W/ Live Distance Tracking Feed,et
 ## 4.2 Functional Requirements 
 Profile System, Messaging System, Distance Tracking, Competitive Mode, Collaborative Mode, Social Mode, Stat Tracking System
 
+## 4.3 Usability Requirements
+Things our app needs in order to ensure good user quality of life. Examples would be quick creation of sessions, responsive menus, support for multiple phone resolutions, etc.
+
 # 5. Plan
 
 ## 6. Team Members
