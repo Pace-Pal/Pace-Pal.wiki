@@ -53,21 +53,19 @@ The database stores user accounts, statistics and real time information such as 
 ## **3.2 Structured Database**
 Since Pace-Pal will give the user the ability to check statistics for daily, weekly, and monthly achievements it is necessary to have a well structured database. With Firestore it is possible to structure data in many ways. A hierarchy can be created to store related data that can be easily retrieved using expressive queries.
 
- 
+# 4. Requirements 
 
+## 4.1 UI Requirements
 
-## 4. Team Members
+# 5. Plan
+
+## 6. Team Members
 * Aaron Marroquin
 * Feliciano Murillo
 * Marissa Palos
 * Mason Juarez
 
-5. Team Numbers
-
-
-
-## 6. Lab hour
-
+## 7. Lab hour
 3:30 Lab
 
 # Diagrams
