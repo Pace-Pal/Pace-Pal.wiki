@@ -84,5 +84,5 @@ Outlines the timeline we want for getting this thing done on time.
 
 # Diagrams
 
-
+![](https://i.imgur.com/phwEQZq.png)
 
