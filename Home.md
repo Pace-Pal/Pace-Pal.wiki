@@ -60,6 +60,33 @@ Since Pace-Pal will give the user the ability to check statistics for daily, wee
 ## 4.1 UI Requirements
 Login Page, Main Menu, Stats Page, Map Display W/ Live Distance Tracking Feed,etc
 
+UIR1:
+ First Window: 
+-Description: Once the user has downloaded and started the app a window must be displayed
+-Rationale: Allows the user to see the UI
+-Dependency: None
+
+UIR2:
+Login Page:
+-Description: Once the first window has been displayed a window is necessary for the user to access an existing account, 
+retrieve a forgotten password or make a new account.
+-Rationale: Allows the user to create an account and/or login to an existing account
+-Dependency: UIR1
+
+UIR3:
+Main Menu:
+-Description: Given that the user has an account and has logged in, it is necessary to have a page that will guide 
+the user through the UI.
+-Rationale: Allows the user to navigate through the apps functionality
+-Dependency: UIR2
+
+UIR4:
+Stats Page:
+-Description: Given that the user has selected to see his stats from the main page, the stats page will display 
+the users exercise statistics.
+-Rationale: It is one of the applications uses.
+-Dependency: UIR3
+
 ## 4.2 Functional Requirements 
 Profile System, Messaging System, Distance Tracking, Competitive Mode, Collaborative Mode, Social Mode, Stat Tracking System
 
