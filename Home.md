@@ -1,7 +1,6 @@
 Welcome to the Pace-Pal wiki!
 
 [1. Introduction](https://github.com/AzureDoritos/Pace-Pal/wiki#1introduction)
-
 [2. Software Description](https://github.com/AzureDoritos/Pace-Pal/wiki#2-description)
 [3. Database](https://github.com/AzureDoritos/Pace-Pal/wiki#3-database)
 [4. Requirements](https://github.com/AzureDoritos/Pace-Pal/wiki#4-requirements)
@@ -91,16 +90,8 @@ the users exercise statistics.
 ## 4.2 Functional Requirements 
 Profile System, Messaging System, Distance Tracking, Competitive Mode, Collaborative Mode, Social Mode, Stat Tracking System
 
-FR1: 
-User Registration
--Description: The user should be able to create an account for our Application. The user must provide a username, email, and password. 
--Rationale: The user needs to register in order to use our application.
--Dependency: None
-
 ## 4.3 Usability Requirements
 Things our app needs in order to ensure good user quality of life. Examples would be quick creation of sessions, responsive menus, support for multiple phone resolutions, etc.
-
-
 
 # 5. Plan
 Outlines the timeline we want for getting this thing done on time. 
