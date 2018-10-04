@@ -90,6 +90,12 @@ the users exercise statistics.
 ## 4.2 Functional Requirements 
 Profile System, Messaging System, Distance Tracking, Competitive Mode, Collaborative Mode, Social Mode, Stat Tracking System
 
+FR1: 
+User Registration
+-Description: The user should be able to create an account for our Application. The user must provide a username, email, and password. 
+-Rationale: The user needs to register in order to use our application.
+-Dependency: None
+
 ## 4.3 Usability Requirements
 Things our app needs in order to ensure good user quality of life. Examples would be quick creation of sessions, responsive menus, support for multiple phone resolutions, etc.
 
