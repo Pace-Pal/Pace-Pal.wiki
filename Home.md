@@ -62,36 +62,51 @@ Login Page, Main Menu, Stats Page, Map Display W/ Live Distance Tracking Feed,et
 
 UIR1:
  First Window: 
+
 -Description: Once the user has downloaded and started the app a window must be displayed
+
 -Rationale: Allows the user to see the UI
+
 -Dependency: None
 
 UIR2:
 Login Page:
+
 -Description: Once the first window has been displayed a window is necessary for the user to access an existing account, 
 retrieve a forgotten password or make a new account.
+
 -Rationale: Allows the user to create an account and/or login to an existing account
+
 -Dependency: UIR1
 
 UIR3:
 Main Menu:
+
 -Description: Given that the user has an account and has logged in, it is necessary to have a page that will guide 
 the user through the UI.
+
 -Rationale: Allows the user to navigate through the apps functionality
+
 -Dependency: UIR2
 
 UIR4:
 Stats Page:
+
 -Description: Given that the user has selected to see his stats from the main page, the stats page will display 
 the users exercise statistics.
+
 -Rationale: It is one of the applications uses.
+
 -Dependency: UIR3
 
 UIR5:
 Map Display page:
+
 -Description: Given that the user has selected to start a workout session from the main page, the map display page will
 track (live) the distance traveled by the users.
-Rationale: Allows a user to start a work out session
+
+-Rationale: Allows a user to start a work out session
+
 -Dependency: UIR3
 
 
