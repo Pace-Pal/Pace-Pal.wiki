@@ -96,6 +96,9 @@ User Registration
 -Rationale: The user needs to register in order to use our application.
 -Dependency: None
 
+FR2:
+Messaging System
+
 ## 4.3 Usability Requirements
 Things our app needs in order to ensure good user quality of life. Examples would be quick creation of sessions, responsive menus, support for multiple phone resolutions, etc.
 
