@@ -87,6 +87,15 @@ the users exercise statistics.
 -Rationale: It is one of the applications uses.
 -Dependency: UIR3
 
+UIR5:
+Map Display page:
+-Description: Given that the user has selected to start a workout session from the main page, the map display page will
+track (live) the distance traveled by the users.
+Rationale: Allows a user to start a work out session
+-Dependency: UIR3
+
+
+
 ## 4.2 Functional Requirements 
 Profile System, Messaging System, Distance Tracking, Competitive Mode, Collaborative Mode, Social Mode, Stat Tracking System
 
