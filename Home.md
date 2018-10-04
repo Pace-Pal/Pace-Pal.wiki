@@ -99,6 +99,10 @@ User Registration
 FR2:
 Messaging System
 
+-Description: Users have the means to communicate with their friends at any point, as long as they are not in a running session. We do not promote running and messaging simultaneously, as this poses a serious hazard.
+-Rationale: PacePal facilitates communication between friends, and the messaging system is one of the ways PacePal accomplishes that.
+-Dependency: None
+
 ## 4.3 Usability Requirements
 Things our app needs in order to ensure good user quality of life. Examples would be quick creation of sessions, responsive menus, support for multiple phone resolutions, etc.
 
