@@ -100,6 +100,12 @@ User Registration
 -Dependency: None
 
 FR2:
+User Login
+-Description: Given that a user has registered, they should be able to login to the Pace-Pal application. 
+-Rationale: User needs to be signed in to their account in order to use the application's features.
+-Dependency: FR1
+
+FR:
 Messaging System
 
 -Description: Users have the means to communicate with their friends at any point, as long as they are not in a running session. We do not promote running and messaging simultaneously, as this poses a serious hazard.
