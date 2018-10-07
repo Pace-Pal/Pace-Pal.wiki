@@ -105,6 +105,25 @@ User Login
 -Rationale: User needs to be signed in to their account in order to use the application's features.
 -Dependency: FR1
 
+FR3:
+USername/Password Retrieval 
+-Description: If a user forgets their username or password they should be able to retrieve them. 
+-Rationale: A user needs to be able to sign in even if they forget some of their information.
+-Dependency: FR1
+
+FR4:
+Create a Pace-Pal Session
+Description: A user should be able to begin a Pace-Pal session in one of the three modes.
+Rationale: So the user can begin using the application's primary function.
+Dependency:None
+
+FR5:
+Invite Friends to a Session
+Description: A user should be able to invite their friends to a Pace-Pal session before it begins.
+Rationale: So the user can share a session with their friends.
+Dependency: FR4
+
+
 FR:
 Messaging System
 
