@@ -132,13 +132,13 @@ USername/Password Retrieval
 
 FR4:
 Create a Pace-Pal Session
-Description: A user should be able to begin a Pace-Pal session in one of the three modes.
+-Description: A user should be able to begin a Pace-Pal session in one of the three modes.
 Rationale: So the user can begin using the application's primary function.
 Dependency:None
 
 FR5:
 Invite Friends to a Session
-Description: A user should be able to invite their friends to a Pace-Pal session before it begins.
+-Description: A user should be able to invite their friends to a Pace-Pal session before it begins.
 Rationale: So the user can share a session with their friends.
 Dependency: FR4
 
