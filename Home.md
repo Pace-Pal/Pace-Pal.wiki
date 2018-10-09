@@ -15,7 +15,7 @@ Pace Pal in an app that communicates the real-time distance traveled between two
 
 In a world of fitness, PacePal allows friends to do Collaborative Cardio. How does this work? Two people in completely different locations are able to walk or run together in real-time.
 
-Users will have the freedom to choose from 3 modes: **Competitive, Collaborative, and Social.**
+
 
 ## **1.2 Scope**
 
@@ -28,11 +28,11 @@ Features:
 
 &#127939; Keep Track of distance of a person (two people, more?)
 
-&#10084; Cardio stats 
+&#10084; Cardio stats: A user can see how much distance they have traveled over the course off all of their Pace-Pal sessions.
 
-&#127908; Voice Feedback
+&#127908; Voice Feedback: ??????
 
-Pace-Pal will include three modes:
+Users will have the freedom to choose from 3 modes: **Competitive, Collaborative, and Social.**
 
 * **In the Competitive mode,** friends decide on a Goal Distance; for example, two friends want to see who runs 3 miles first. PacePal will silmutaneously track each friend, although they may be competing in two completely different neighborhoods. 
 
