@@ -42,8 +42,6 @@ Users will have the freedom to choose from 3 modes: **Competitive, Collaborative
 
 # 2. Software Description
 
-
-
 ## 2.1 The Client
 The client for Pace-Pal will be a mobile application created using c++ with Android Studio as an IDE. The application will be the primary interface through which users initiate actions provided by our app. These actions include signing in, messaging other users, initiating one of the three modes (competitive, collaborative, and casual), and viewing their cardio stats. A GUI will be provided to enhance the user experience as they initiate these actions and will be created with Android Studio's Layout Editor. 
 
@@ -67,34 +65,44 @@ Login Page, Main Menu, Stats Page, Map Display W/ Live Distance Tracking Feed,et
 UIR1:
  First Window: 
 -Description: Once the user has downloaded and started the app a window must be displayed
+
 -Rationale: Allows the user to see the UI
+
 -Dependency: None
 
 UIR2:
 Login Page:
 -Description: Once the first window has been displayed a window is necessary for the user to access an existing account, 
 retrieve a forgotten password or make a new account.
+
 -Rationale: Allows the user to create an account and/or login to an existing account
+
 -Dependency: UIR1
 
 UIR3:
 Main Menu:
 -Description: Given that the user has an account and has logged in, it is necessary to have a page that will guide 
 the user through the UI.
+
 -Rationale: Allows the user to navigate through the apps functionality
+
 -Dependency: UIR2
 
 UIR4:
 Stats Page:
 -Description: Given that the user has selected to see his stats from the main page, the stats page will display 
 the users exercise statistics.
+
 -Rationale: It is one of the applications uses.
+
 -Dependency: UIR3
 
 UIR5:
 Map Display Page:
 -Description: Given the user has decided to go into a workout session, the map display page will display the workout session.
+
 -Rationale: Display the workout session
+
 -Dependency: UIR3 
 
 
