@@ -17,12 +17,6 @@ In a world of fitness, PacePal allows friends to do Collaborative Cardio. How do
 
 Users will have the freedom to choose from 3 modes: **Competitive, Collaborative, and Social.**
 
-* **In the Competitive mode,** friends decide on a Goal Distance; for example, two friends want to see who runs 3 miles first. PacePal will silmutaneously track each friend, although they may be competing in two completely different neighborhoods. 
-
-* **In the Collaborative mode,** two friends work towards a common goal; for example, two friends want to walk a **combined** distance of 4 miles. PacePal gives those friends the flexibility to walk in their own respective locations, while still working on the same goal.
-
-* **In Social mode,** users are able to have a stress-free experience, void of any goals or competition. PacePal will facilitate a friendly cardio session, tracking their stats, but not encouraging competition. 
-
 ## **1.2 Scope**
 
 In a growing world of fitness an app to revolutionize fitness is essential. That is where PacePal comes in. PacePal is an app that will encourage friends to come together and work out. PacePal will encourage people to go out and work out together by allowing friends to run or walk in real time. PacePal will provide several functionalities that will allow individuals to track their daily, weekly and monthly stats.
@@ -38,7 +32,17 @@ Features:
 
 &#127908; Voice Feedback
 
+Pace-Pal will include three modes:
+
+* **In the Competitive mode,** friends decide on a Goal Distance; for example, two friends want to see who runs 3 miles first. PacePal will silmutaneously track each friend, although they may be competing in two completely different neighborhoods. 
+
+* **In the Collaborative mode,** two friends work towards a common goal; for example, two friends want to walk a **combined** distance of 4 miles. PacePal gives those friends the flexibility to walk in their own respective locations, while still working on the same goal.
+
+* **In Social mode,** users are able to have a stress-free experience, void of any goals or competition. PacePal will facilitate a friendly cardio session, tracking their stats, but not encouraging competition. 
+
 # 2. Software Description
+
+
 
 ## 2.1 The Client
 The client for Pace-Pal will be a mobile application created using c++ with Android Studio as an IDE. The application will be the primary interface through which users initiate actions provided by our app. These actions include signing in, messaging other users, initiating one of the three modes (competitive, collaborative, and casual), and viewing their cardio stats. A GUI will be provided to enhance the user experience as they initiate these actions and will be created with Android Studio's Layout Editor. 
