@@ -112,7 +112,7 @@ Profile System, Messaging System, Distance Tracking, Competitive Mode, Collabora
 -Dependency: FR1
 
 **FR3:**
-**USername/Password Retrieval **
+**Username/Password Retrieval**
 -Description: If a user forgets their username or password they should be able to retrieve them. 
 -Rationale: A user needs to be able to sign in even if they forget some of their information.
 -Dependency: FR1
@@ -120,14 +120,14 @@ Profile System, Messaging System, Distance Tracking, Competitive Mode, Collabora
 **FR4:**
 **Create a Pace-Pal Session**
 -Description: A user should be able to begin a Pace-Pal session in one of the three modes.
-Rationale: So the user can begin using the application's primary function.
-Dependency:FR2
+-Rationale: So the user can begin using the application's primary function.
+-Dependency:FR2
 
 **FR5:**
 **Add friends:**
 - Description: A user should be able to add friends who are also registered on the app
-Rationale: An organized way for players to invite users to their session
-Dependency: FR1
+-Rationale: An organized way for players to invite users to their session
+-Dependency: FR1
 
 **FR6:**
 **Invite Friends to a Session**
