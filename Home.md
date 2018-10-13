@@ -30,7 +30,7 @@ Features:
 
 &#10084; Cardio stats: A user can see the distance they have traveled over the course off all of their Pace-Pal sessions.
 
-&#127908; Voice Feedback: Phrases that provide updates on the state of the session for users so they do not have to check their phones.
+&#127908; Voice Feedback: Phrases that provide updates on the state of the session for users so they do not have to check their phones, such as periodic updates on their distance or updates on the connected player.
 
 Users will have the freedom to choose from 3 modes: **Competitive, Collaborative, and Social.**
 
