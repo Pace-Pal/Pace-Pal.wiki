@@ -145,11 +145,11 @@ Outlines the timeline we want for getting this thing done on time.
 | Week   | Front-End Goal| Back-End Goal | Planning Goal |
 |--------|---------------|---------------|---------------|    
 | 1-2    | * | * | Discuss direction of project |
-| 3-4    |  Begin wire frames   |     *        | Decide fundamental requirements,  |
+| 3-4    |  Begin wire frames   |     *        | Decide fundamental requirements and overall scope  |
 | 5-6    |  UI Plan Finished   |     *        | Finalize fundamental requirements |
-| 7-8    |                 |             |
-| 9-10    |                 |             |
-| 11-12    |                 |             |
+| 7-8    |                 |             |       |
+| 9-10    |                 |             |      |
+| 11-12    |                 |             |      |
 
 ## 6. Team Members
 * Aaron Marroquin
