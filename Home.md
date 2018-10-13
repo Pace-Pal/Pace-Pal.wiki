@@ -144,7 +144,10 @@ Outlines the timeline we want for getting this thing done on time.
 
 | Week   | Front-End Goal| Back-End Goal |
 |--------|---------------|---------------|     
-| 1-2    | UI Plan Finished| Firebase Integrated into Project
+| 1-2    | UI Plan Finished| Firebase Integrated into Project|
+| 2-4    |                 |             |
+| 2-4    |                 |             |
+| 2-4    |                 |             |
 
 ## 6. Team Members
 * Aaron Marroquin
