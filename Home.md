@@ -136,8 +136,8 @@ Rationale: So the user can share a session with their friends.
 Dependency: FR4
 
 
-FR7:
-Messaging System
+**FR7:**
+**Messaging System**
 -Description: Users have the means to communicate with their friends at any point, as long as they are not in a running session. We do not promote running and messaging simultaneously, as this poses a serious hazard.
 -Rationale: PacePal facilitates communication between friends, and the messaging system is one of the ways PacePal accomplishes that.
 -Dependency: None
