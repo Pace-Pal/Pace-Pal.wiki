@@ -142,11 +142,11 @@ Things our app needs in order to ensure good user quality of life. Examples woul
 # 5. Plan
 Outlines the timeline we want for getting this thing done on time. 
 
-| Week   | Front-End Goal| Back-End Goal |
-|--------|---------------|---------------|     
-| 1-2    | UI Plan Finished| Firebase Integrated into Project|
-| 3-4    |           |             |
-| 5-6    |                 |             |
+| Week   | Front-End Goal| Back-End Goal | Planning Goal |
+|--------|---------------|---------------|---------------|    
+| 1-2    | * | * | Discuss direction of project |
+| 3-4    |  Begin wire frames   |     *        | Decide fundamental requirements,  |
+| 5-6    |  UI Plan Finished   |     *        | Finalize fundamental requirements |
 | 7-8    |                 |             |
 | 9-10    |                 |             |
 | 11-12    |                 |             |
