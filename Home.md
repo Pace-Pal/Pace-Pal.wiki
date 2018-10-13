@@ -28,7 +28,7 @@ Features:
 
 &#127939; Keep Track of distance of a person (two people, more?)
 
-&#10084; Cardio stats: A user can see how much distance they have traveled over the course off all of their Pace-Pal sessions.
+&#10084; Cardio stats: A user can see the distance they have traveled over the course off all of their Pace-Pal sessions.
 
 &#127908; Voice Feedback: Phrases that provide updates on the state of the session for users so they do not have to check their phones.
 
