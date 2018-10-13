@@ -63,7 +63,7 @@ Since Pace-Pal will give the user the ability to check statistics for daily, wee
 Login Page, Main Menu, Stats Page, Map Display W/ Live Distance Tracking Feed,etc
 
 **UIR1:**
- **First Window: **
+ **First Window:**
 -Description: Once the user has downloaded and started the app a window must be displayed
 -Rationale: Allows the user to see the UI
 -Dependency: None
