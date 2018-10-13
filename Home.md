@@ -125,7 +125,7 @@ Profile System, Messaging System, Distance Tracking, Competitive Mode, Collabora
 
 **FR5:**
 **Add friends:**
-- Description: A user should be able to add friends who are also registered on the app
+-Description: A user should be able to add friends who are also registered on the app
 -Rationale: An organized way for players to invite users to their session
 -Dependency: FR1
 
