@@ -99,38 +99,44 @@ Map Display Page:
 ## 4.2 Functional Requirements 
 Profile System, Messaging System, Distance Tracking, Competitive Mode, Collaborative Mode, Social Mode, Stat Tracking System
 
-FR1: 
-User Registration
+**FR1: **
+**User Registration**
 -Description: The user should be able to create an account for our Application. The user must provide a username, email, and password. 
 -Rationale: The user needs to register in order to use our application.
 -Dependency: None
 
-FR2:
-User Login
+**FR2:**
+**User Login**
 -Description: Given that a user has registered, they should be able to login to the Pace-Pal application. 
 -Rationale: User needs to be signed in to their account in order to use the application's features.
 -Dependency: FR1
 
-FR3:
-USername/Password Retrieval 
+**FR3:**
+**USername/Password Retrieval **
 -Description: If a user forgets their username or password they should be able to retrieve them. 
 -Rationale: A user needs to be able to sign in even if they forget some of their information.
 -Dependency: FR1
 
-FR4:
-Create a Pace-Pal Session
+**FR4:**
+**Create a Pace-Pal Session**
 -Description: A user should be able to begin a Pace-Pal session in one of the three modes.
 Rationale: So the user can begin using the application's primary function.
-Dependency:None
+Dependency:FR2
 
-FR5:
-Invite Friends to a Session
+**FR5:**
+**Add friends:**
+- Description: A user should be able to add friends who are also registered on the app
+Rationale: An organized way for players to invite users to their session
+Dependency: FR1
+
+**FR6:**
+**Invite Friends to a Session**
 -Description: A user should be able to invite their friends to a Pace-Pal session before it begins.
 Rationale: So the user can share a session with their friends.
 Dependency: FR4
 
 
-FR6:
+FR7:
 Messaging System
 -Description: Users have the means to communicate with their friends at any point, as long as they are not in a running session. We do not promote running and messaging simultaneously, as this poses a serious hazard.
 -Rationale: PacePal facilitates communication between friends, and the messaging system is one of the ways PacePal accomplishes that.
