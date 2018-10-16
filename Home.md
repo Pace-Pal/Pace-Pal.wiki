@@ -1,3 +1,5 @@
+![Logo](https://i.imgur.com/CYKhEFN.png)
+
 Welcome to the Pace-Pal wiki!
 
 [1. Introduction](https://github.com/AzureDoritos/Pace-Pal/wiki#1introduction)
