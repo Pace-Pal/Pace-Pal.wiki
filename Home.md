@@ -153,7 +153,7 @@ Outlines the timeline we want for getting this thing done on time.
 | 2  | Profile Page, Friend Search Page | * |
 | 3-4    |  Begin wire frames   |     *        |
 | 5-6    |  UI Plan Finished   |     *        |
-| 7-8    |                |          |
+| 7-8    |  Login Page, Main Menu  |          |
 | 9-10    |                 |             |
 | 11-12    |                 |             |
 
