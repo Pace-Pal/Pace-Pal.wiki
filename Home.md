@@ -154,9 +154,9 @@ Outlines the timeline we want for getting this thing done on time.
 | 3-4    |  Begin wire frames   |     *        |
 | 5-6    |  UI Plan Finished   |     *        |
 | 7-8    |  Login Page, Main Menu  | Determine API, Integrate API, Studio, and Firebase|
-| 9-10    |  Profile Page, Friend Search Page  | User Registration,  Distance Tracking Algorithm (start on/finish)|
-| 11-12    | Map Interface, Invite Friends to Session Page|  Distance Tracking Algorithm, Extend Algorithm to Two Users|
-| 13 - 14 |Stat tracking Page, Messaging Page|Modify Algorithm for Competitive Mode, Invite Friends Functionality |
+| 9-10     |  Profile Page, Friend Search Page  | User Registration,  Distance Tracking Algorithm (start on/finish)|
+| 11-12     | Map Interface, Invite Friends to Session Page|  Distance Tracking Algorithm, Extend Algorithm to Two Users |
+| 13-14  |Stat tracking Page, Messaging Page |Modify Algorithm for Competitive Mode, Invite Friends Functionality  |
 
 ## 6. Team Members
 * Aaron Marroquin
