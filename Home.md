@@ -171,6 +171,6 @@ Outlines the timeline we want for getting this thing done on time.
 
 # Diagrams
 
-![]https://imgur.com/a/5aYlqmS
+![]https://i.imgur.com/mrz0Ovd.jpg
 Pace-Pal Wirefram: https://marvelapp.com/5j1dga3
 
