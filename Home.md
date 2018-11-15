@@ -169,8 +169,11 @@ Outlines the timeline we want for getting this thing done on time.
 ## 7. Lab hour
 3:30 Lab
 
-# Diagrams
+# 8. Diagrams
+## 8.1 Class Diagram
 ![](https://i.imgur.com/mrz0Ovd.jpg)
+
+## 8.2 Class Diagram
 ![](https://github.com/AzureDoritos/Pace-Pal/blob/Branch_5/Images/Pace-Pal%20Class%20Diagram.png)
 Pace-Pal Wirefram: https://marvelapp.com/5j1dga3
 
