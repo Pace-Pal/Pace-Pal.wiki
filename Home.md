@@ -171,5 +171,6 @@ Outlines the timeline we want for getting this thing done on time.
 
 # Diagrams
 ![](https://i.imgur.com/mrz0Ovd.jpg)
+![](https://files.slack.com/files-pri/TCTTHT77U-FE4PYD2AG/pace-pal_class_diagram.png)
 Pace-Pal Wirefram: https://marvelapp.com/5j1dga3
 
