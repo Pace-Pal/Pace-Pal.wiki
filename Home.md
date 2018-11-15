@@ -175,5 +175,6 @@ Outlines the timeline we want for getting this thing done on time.
 
 ## 8.2 Class Diagram
 ![](https://github.com/AzureDoritos/Pace-Pal/blob/Branch_5/Images/Pace-Pal%20Class%20Diagram.png)
-Pace-Pal Wirefram: https://marvelapp.com/5j1dga3
+## 8.3 Wire Frames
+https://marvelapp.com/5j1dga3
 
