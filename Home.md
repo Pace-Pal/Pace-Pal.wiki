@@ -170,11 +170,15 @@ Outlines the timeline we want for getting this thing done on time.
 3:30 Lab
 
 # 8. Diagrams
-## 8.1 Class Diagram
+## 8.1 Use Case Diagram
 ![](https://i.imgur.com/mrz0Ovd.jpg)
 
 ## 8.2 Class Diagram
 ![](https://github.com/AzureDoritos/Pace-Pal/blob/Branch_5/Images/Pace-Pal%20Class%20Diagram.png)
-## 8.3 Wire Frames
+
+## 8.3 Sequence  Diagram
+
+
+## 8.4 Wire Frames
 https://marvelapp.com/5j1dga3
 
