@@ -177,7 +177,7 @@ Outlines the timeline we want for getting this thing done on time.
 ![](https://github.com/AzureDoritos/Pace-Pal/blob/Branch_5/Images/Pace-Pal%20Class%20Diagram.png)
 
 ## 8.3 Sequence  Diagram
-![](https://imgur.com/a/qE0emon)
+![](https://imgur.com/gallery/qE0emon)
 
 ## 8.4 Wire Frames
 https://marvelapp.com/5j1dga3
