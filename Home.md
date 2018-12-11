@@ -103,23 +103,17 @@ Profile System, Messaging System, Distance Tracking, Competitive Mode, Collabora
 
 **FR1:**
 **User Registration**
--Description: The user should be able to create an account for our Application. The user must provide a username, email, and password. 
+-Description: The user must be able to sign in using Google sign in. Then the user must create a username and enter their first and last name. This information is saved into Firebase Authentication database and added to FireBase Cloud Firestore database. 
 -Rationale: The user needs to register in order to use our application.
 -Dependency: None
 
 **FR2:**
-**User Login**
--Description: Given that a user has registered, they should be able to login to the Pace-Pal application. 
--Rationale: User needs to be signed in to their account in order to use the application's features.
+**User Silent Login**
+-Description: Given that a user has registered with Google sign in, they should be able to enter the app automatically without having to sign in explicitly.
+-Rationale: User can launch the app and access the main content without having to sign in every time.
 -Dependency: FR1
 
 **FR3:**
-**Username/Password Retrieval**
--Description: If a user forgets their username or password they should be able to retrieve them. 
--Rationale: A user needs to be able to sign in even if they forget some of their information.
--Dependency: FR1
-
-**FR4:**
 **Create a Pace-Pal Session**
 -Description: A user should be able to begin a Pace-Pal session in one of the three modes.
 -Rationale: So the user can begin using the application's primary function.
@@ -127,18 +121,27 @@ Profile System, Messaging System, Distance Tracking, Competitive Mode, Collabora
 
 **FR5:**
 **Add friends:**
--Description: A user should be able to add friends who are also registered on the app
+-Description: A user should be able to add friends who are also registered on the app.
 -Rationale: An organized way for players to invite users to their session
 -Dependency: FR1
 
 **FR6:**
+**View Friend's List:**
+-Description: A user should be able to view their friends in a list. 
+-Rationale: An organized way for a user to view their friends. 
+
+**FR7:**
+**View Friend's Profile:**
+-Description: A user should be able to view their friends' profiles and to check their stats. 
+-Rationale: An organized way for a user to check their friends' stats. 
+
+**FR8:**
 **Invite Friends to a Session**
 -Description: A user should be able to invite their friends to a Pace-Pal session before it begins.
 Rationale: So the user can share a session with their friends.
 Dependency: FR4
 
-
-**FR7:**
+**FR9:**
 **Messaging System**
 -Description: Users have the means to communicate with their friends at any point, as long as they are not in a running session. We do not promote running and messaging simultaneously, as this poses a serious hazard.
 -Rationale: PacePal facilitates communication between friends, and the messaging system is one of the ways PacePal accomplishes that.
