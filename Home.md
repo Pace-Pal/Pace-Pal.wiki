@@ -162,6 +162,7 @@ Outlines the timeline we want for getting this thing done on time.
 | 8-9     |  Profile Page, Friend Search Page  | User Registration,  Distance Tracking Algorithm (start on/finish)|
 | 9-10     | Map Interface, Invite Friends to Session Page |  Distance Tracking Algorithm, Extend Algorithm to Two Users|
 | 10-11  |Stat tracking Page, Messaging Page |Modify Algorithm for Competitive Mode, Invite Friends Functionality  |
+| 11-12  |Test app with phones, Map Menu, Create sessions|Integrate MapBox SDK, Allow User tracking via MapBox| 
 
 ## 6. Team Members
 * Aaron Marroquin
