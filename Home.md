@@ -179,7 +179,6 @@ Outlines the timeline we want for getting this thing done on time.
 ![](https://i.imgur.com/mrz0Ovd.jpg)
 
 ## 8.2 Class Diagram
-![](https://github.com/AzureDoritos/Pace-Pal/blob/Branch_5/Images/Pace-Pal%20Class%20Diagram.png)
 ![](https://github.com/AzureDoritos/Pace-Pal/blob/master/Images/Pic2Pace.PNG)
 ![](https://github.com/AzureDoritos/Pace-Pal/blob/master/Images/Pic3Pace.PNG)
 ![](https://github.com/AzureDoritos/Pace-Pal/blob/master/Images/pic4Pace.PNG)
