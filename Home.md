@@ -119,29 +119,29 @@ Profile System, Messaging System, Distance Tracking, Competitive Mode, Collabora
 -Rationale: So the user can begin using the application's primary function.
 -Dependency:FR2
 
-**FR5:**
+**FR4:**
 **Add friends:**
 -Description: A user should be able to add friends who are also registered on the app.
 -Rationale: An organized way for players to invite users to their session
 -Dependency: FR1
 
-**FR6:**
+**FR5:**
 **View Friend's List:**
 -Description: A user should be able to view their friends in a list. 
 -Rationale: An organized way for a user to view their friends. 
 
-**FR7:**
+**FR6:**
 **View Friend's Profile:**
 -Description: A user should be able to view their friends' profiles and to check their stats. 
 -Rationale: An organized way for a user to check their friends' stats. 
 
-**FR8:**
+**FR7:**
 **Invite Friends to a Session**
 -Description: A user should be able to invite their friends to a Pace-Pal session before it begins.
 Rationale: So the user can share a session with their friends.
 Dependency: FR4
 
-**FR9:**
+**FR8:**
 **Messaging System**
 -Description: Users have the means to communicate with their friends at any point, as long as they are not in a running session. We do not promote running and messaging simultaneously, as this poses a serious hazard.
 -Rationale: PacePal facilitates communication between friends, and the messaging system is one of the ways PacePal accomplishes that.
